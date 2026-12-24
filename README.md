@@ -1,20 +1,20 @@
-# Kalkulator Ionic
+# Ionic Calculator
 
-Aplikasi kalkulator sederhana yang dibangun dengan Ionic dan Angular. Proyek ini merupakan latihan pengikatan data antara tampilan dan komponen.
+A simple calculator app built with Ionic and Angular. It was built to practice data binding between templates and components.
 
-## Fitur
+## Features
 
-- Penjumlahan, pengurangan, perkalian, dan pembagian dua bilangan
+- Addition, subtraction, multiplication, and division of two numbers
 
-## Teknologi
+## Tech Stack
 
 - Ionic 5
 - Angular 10
 - TypeScript
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: Node.js yang kompatibel dengan Angular 10 dan Ionic CLI.
+Prerequisites: a Node.js version compatible with Angular 10, and the Ionic CLI.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Calculator_Ionic.git
@@ -23,6 +23,6 @@ npm install
 ionic serve
 ```
 
-## Catatan
+## Notes
 
-- Input dibaca sebagai bilangan bulat, sehingga angka desimal akan terpotong.
+- Inputs are read as integers, so decimal values are truncated.
