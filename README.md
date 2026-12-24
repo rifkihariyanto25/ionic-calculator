@@ -17,8 +17,8 @@ A simple calculator app built with Ionic and Angular. It was built to practice d
 Prerequisites: a Node.js version compatible with Angular 10, and the Ionic CLI.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Calculator_Ionic.git
-cd Calculator_Ionic
+git clone https://github.com/rifkihariyanto25/ionic-calculator.git
+cd ionic-calculator
 npm install
 ionic serve
 ```
